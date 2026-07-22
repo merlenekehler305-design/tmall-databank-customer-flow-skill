@@ -1,0 +1,4 @@
+interface:
+  display_name: "天猫数据银行老客流入流出"
+  short_description: "按统一口径圈选老客流入流出人群并抓取品类偏好明细结果"
+  default_prompt: "Use $pull-tmall-databank-customer-flow to validate my request, run the authorized Tmall Databank customer-flow workflow, and return raw evidence plus a checked result workbook."

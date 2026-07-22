@@ -1,0 +1,9 @@
+{
+  "name": "tmall-databank-customer-flow-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  }
+}
